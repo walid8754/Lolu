@@ -1,0 +1,5 @@
+{
+  "name": "Insight Assistant",
+  "description": "An AI assistant that researches topics using Google Search, analyzes the findings, and provides structured conclusions.",
+  "requestFramePermissions": ["microphone", "camera", "geolocation"]
+}
